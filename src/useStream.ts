@@ -11,7 +11,12 @@ export function useStream() {
     let alive = true;
     fetch('/api/history?limit=300')
       .then((r) => r.json())
-      .then((rows: Reading[]) => alive && setHistory(rows))
+      .then((rows: Reading[]) => {
+        if (alive && Array.isArray(rows)) {
+          setHistory(rows);
+          if (rows.length > 0) setLatest(rows[rows.length - 1]);
+        }
+      })
       .catch(() => {});
 
     const es = new EventSource('/api/stream');

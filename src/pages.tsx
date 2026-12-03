@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 import {
   LineChart, Line, XAxis, YAxis, Tooltip, ResponsiveContainer, CartesianGrid, Legend,
 } from 'recharts';
-import { Battery, Gauge, Navigation2, Wind, AlertTriangle, Download } from 'lucide-react';
+import { Battery, Wind, AlertTriangle, Download, Navigation2 } from 'lucide-react';
 import Map2D from './Map2D';
 import Twin3D from './Twin3D';
 import type { Reading } from './types';
@@ -375,8 +375,8 @@ export function History({ history }: PageProps) {
 }
 
 export function Architecture() {
-  const flow = ['Drone + Sensors', 'ESP32 / Companion Computer', 'MQTT / MAVLink', 'Backend (FastAPI)', 'Digital Twin', 'AI Analytics', 'Adaptive Navigation', 'Dashboard'];
-  const stack = ['PX4 / ArduPilot', 'ROS2', 'Gazebo', 'FastAPI', 'PostgreSQL (planned)', 'React', 'Leaflet', 'react-three-fiber', 'Scikit-learn / TensorFlow / PyTorch (planned)'];
+  const flow = ['Drone + Sensors', 'ESP32 / Companion Computer', 'MQTT / MAVLink', 'Backend (Node.js / Express)', 'Digital Twin', 'AI Analytics', 'Adaptive Navigation', 'Dashboard'];
+  const stack = ['PX4 / ArduPilot', 'ROS2', 'Gazebo', 'Express', 'PostgreSQL (planned)', 'React', 'Leaflet', 'react-three-fiber', 'Scikit-learn / TensorFlow / PyTorch (planned)'];
   return (
     <div className="space-y-4">
       <Card title="Data flow">

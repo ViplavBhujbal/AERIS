@@ -1,0 +1,5 @@
+{
+  "name": "AERIS – Environmental Intelligence",
+  "description": "Dashboard for drone-based air-quality monitoring with live telemetry streaming, 2D/3D digital twin, heuristic hotspot analytics, and adaptive navigation.",
+  "requestFramePermissions": []
+}
